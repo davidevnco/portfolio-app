@@ -1,0 +1,13 @@
+.git
+.gitignore
+.dockerignore
+.editorconfig
+.nvmrc
+node_modules
+test
+coverage
+eslint.config.js
+Dockerfile
+build-info.json
+*.log
+.env

@@ -1,0 +1,16 @@
+{
+  "name": "Ana Gómez",
+  "role": "Desarrolladora backend",
+  "location": "Medellín, Colombia",
+  "about": "Construyo APIs y ahora también las pongo en internet.",
+  "stack": ["JavaScript", "Python", "SQL", "Docker"],
+  "github": "https://github.com/anagomez",
+  "linkedin": "https://linkedin.com/in/anagomez",
+  "projects": [
+    {
+      "title": "Mi primer despliegue",
+      "description": "Este portafolio, desplegado por mí en mi propio servidor en AWS.",
+      "url": "https://github.com/anagomez/portfolio-app"
+    }
+  ]
+}

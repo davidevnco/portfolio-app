@@ -16,7 +16,7 @@ function formatUptime(totalSeconds) {
 function formatBuildDate(isoDate) {
   const date = new Date(isoDate);
   if (Number.isNaN(date.getTime())) return 'sin dato';
-  return date.toISOString().slice(0, 16).replace('T', ' ');
+  return `${date.toISOString().slice(0, 16).replace('T', ' ')} UTC`;
 }
 
 module.exports = { formatUptime, formatBuildDate };
